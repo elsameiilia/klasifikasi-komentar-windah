@@ -27,7 +27,7 @@ warnings.filterwarnings('ignore')
 Load dataset dan tampilkan 5 data pertama pada tabel.
 """
 
-df = pd.read_csv('/content/drive/MyDrive/Kuliah/Semester 6/Machine Learning/classification_windah/preprocessing_komentar_windah.csv')
+df = pd.read_csv('preprocessing_komentar_windah.csv') # Sesuaikan dengan nama file data yang sudah dilabeli
 df.head()
 
 """## Penemuan pada Dataset (EDA)"""
